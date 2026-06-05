@@ -342,9 +342,9 @@
   // ── Identitet + sparad kalibrering ────────────────────────────────────
   // Byt SCULPTURE_ID per skulptur/deploy (eld, luft, ...). Kan även sättas
   // via ?id=… i URL:en. Avgör vilken placering som hämtas/sparas på servern.
-  const SCULPTURE_ID = (new URLSearchParams(location.search).get('id')) || 'eld'
-  // Namnet som visas på scan-skärmen ("Scanna Eld"). Byt per skulptur.
-  const SCULPTURE_NAME = (new URLSearchParams(location.search).get('name')) || 'Eld'
+  const SCULPTURE_ID = (new URLSearchParams(location.search).get('id')) || 'vatten'
+  // Namnet som visas på scan-skärmen ("Scanna Vatten"). Byt per skulptur.
+  const SCULPTURE_NAME = (new URLSearchParams(location.search).get('name')) || 'Vatten'
   // Meny-appens URL: dit man går vid ✕ och när upplevelsen är slut. Tom = av
   // (då visas "skanna nästa QR"-skärmen istället). Fyll i när menyn är deployad.
   const MENU_URL = 'https://ar-skulptur-meny.vercel.app/'
